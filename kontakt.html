@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="sv" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt | Vasstaksgruppen</title>
+    <meta name="description" content="Kontakta oss för en kostnadsfri offert. Vi svarar snabbt på alla frågor kring vasstak.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: { 50: '#fbf8eb', 100: '#f5efcf', 500: '#cd8f26', 600: '#b26f1c', },
+                        surface: '#fafaf9', forest: '#064e3b',
+                        slate: { 800: '#1e293b', 900: '#0f172a', }
+                    },
+                    fontFamily: { sans: ['Outfit', 'sans-serif'], serif: ['Playfair Display', 'serif'], }
+                }
+            }
+        }
+    </script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style type="text/tailwindcss">
+        body { background-color: theme('colors.surface'); color: theme('colors.slate.800'); }
+        .glass-nav { background: rgba(250, 250, 249, 0.85); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(0, 0, 0, 0.05); }
+    </style>
+</head>
+<body class="antialiased selection:bg-primary-500 selection:text-white">
+
+    <nav class="fixed w-full z-50 glass-nav transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center gap-2">
+                    <i data-lucide="home" class="w-8 h-8 text-primary-500"></i>
+                    <span class="font-serif text-2xl font-bold text-forest tracking-tight">Vasstaksgruppen</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-sm font-medium text-slate-800 hover:text-primary-600 transition-colors">Hem</a>
+                    <a href="tjanster.html" class="text-sm font-medium text-slate-800 hover:text-primary-600 transition-colors">Tjänster</a>
+                    <a href="om-oss.html" class="text-sm font-medium text-slate-800 hover:text-primary-600 transition-colors">Om Oss</a>
+                    <a href="galleri.html" class="text-sm font-medium text-slate-800 hover:text-primary-600 transition-colors">Galleri</a>
+                    <a href="kontakt.html" class="text-sm font-medium text-primary-600 transition-colors">Kontakt</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="pt-32 pb-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <h1 class="text-4xl md:text-6xl font-serif font-bold text-forest mb-6">Kontakta Oss</h1>
+            <p class="text-lg text-gray-600 max-w-2xl mx-auto">Har du frågor eller vill du ha en kostnadsfri offert? Fyll i formuläret nedan så återkommer vi så snart som möjligt.</p>
+        </div>
+
+        <div class="flex flex-col lg:flex-row gap-12 bg-white rounded-3xl shadow-xl border border-gray-100 overflow-hidden">
+            <!-- Contact Info & Map -->
+            <div class="w-full lg:w-2/5 bg-forest text-white p-10 flex flex-col justify-between">
+                <div>
+                    <h3 class="text-3xl font-serif font-bold mb-8">Vi finns här för dig</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <i data-lucide="map-pin" class="w-6 h-6 text-primary-400 mr-4 mt-1 shrink-0"></i>
+                            <div>
+                                <h4 class="font-bold text-lg">Besöksadress</h4>
+                                <p class="text-emerald-100/80 leading-relaxed">Fåborgsvägen 17<br>311 45 Falkenberg</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <i data-lucide="phone" class="w-6 h-6 text-primary-400 mr-4 mt-1 shrink-0"></i>
+                            <div>
+                                <h4 class="font-bold text-lg">Telefon</h4>
+                                <a href="tel:0735904054" class="text-emerald-100/80 hover:text-white transition-colors">0735-904 054</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <i data-lucide="mail" class="w-6 h-6 text-primary-400 mr-4 mt-1 shrink-0"></i>
+                            <div>
+                                <h4 class="font-bold text-lg">E-post</h4>
+                                <a href="mailto:info@mareksbygg.se" class="text-emerald-100/80 hover:text-white transition-colors">info@mareksbygg.se</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-12 rounded-xl overflow-hidden h-48 border border-emerald-800 shadow-inner">
+                    <!-- Map embed targeting Falkenberg -->
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2165.7000858168285!2d12.518663677322971!3d56.91896087352329!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4651a021bb0132b9%3A0xc0fb1f9bb955e69e!2zRsOlYm9yZ3N2w6RnZW4gMTcsIDMxMSA0NSBGYWxrZW5iZXJn!5e0!3m2!1ssv!2sse!4v1700000000000!5m2!1ssv!2sse" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="w-full lg:w-3/5 p-10 lg:p-14 relative">
+                <form id="contact-form" class="space-y-6" novalidate>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="name" class="block text-sm font-semibold text-slate-700 mb-2">Förnamn & Efternamn <span class="text-red-500">*</span></label>
+                            <input type="text" id="name" name="name" class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:border-primary-500 focus:ring-2 focus:ring-primary-500/20 transition-all duration-200 bg-white" placeholder="Kalle Karlsson" required>
+                            <p class="text-red-500 text-sm mt-1 hidden" id="name-error">Vänligen ange ditt namn.</p>
+                        </div>
+                        <div>
+                            <label for="phone" class="block text-sm font-semibold text-slate-700 mb-2">Telefonnummer</label>
+                            <input type="tel" id="phone" name="phone" class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:border-primary-500 focus:ring-2 focus:ring-primary-500/20 transition-all duration-200 bg-white" placeholder="070-123 45 67">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="email" class="block text-sm font-semibold text-slate-700 mb-2">E-postadress <span class="text-red-500">*</span></label>
+                        <input type="email" id="email" name="email" class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:border-primary-500 focus:ring-2 focus:ring-primary-500/20 transition-all duration-200 bg-white" placeholder="kalle@exempel.se" required>
+                        <p class="text-red-500 text-sm mt-1 hidden" id="email-error">Vänligen ange en giltig e-postadress.</p>
+                    </div>
+
+                    <div>
+                        <label for="service" class="block text-sm font-semibold text-slate-700 mb-2">Vad gäller ditt ärende?</label>
+                        <select id="service" name="service" class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:border-primary-500 focus:ring-2 focus:ring-primary-500/20 transition-all duration-200 bg-white text-slate-700">
+                            <option value="nybyggnation">Nyläggning / Nybyggnation</option>
+                            <option value="omlaggning">Omläggning av tak</option>
+                            <option value="reparation">Reparation / Underhåll</option>
+                            <option value="lusthus">Lusthus</option>
+                            <option value="annat">Övrig fråga</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="message" class="block text-sm font-semibold text-slate-700 mb-2">Meddelande <span class="text-red-500">*</span></label>
+                        <textarea id="message" name="message" rows="4" class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:border-primary-500 focus:ring-2 focus:ring-primary-500/20 transition-all duration-200 bg-white resize-none" placeholder="Beskriv ditt projekt eller din fråga här..." required></textarea>
+                        <p class="text-red-500 text-sm mt-1 hidden" id="message-error">Vänligen skriv ett meddelande.</p>
+                    </div>
+
+                    <button type="submit" id="submit-btn" class="w-full py-4 bg-primary-600 hover:bg-primary-500 text-white font-bold rounded-xl shadow-lg hover:shadow-primary-500/40 transition-all duration-300 transform hover:-translate-y-0.5 flex items-center justify-center">
+                        <i data-lucide="send" class="w-5 h-5 mr-2"></i>
+                        Skicka Förfrågan
+                    </button>
+                </form>
+
+                <!-- Success State Overlay -->
+                <div id="success-state" class="absolute inset-0 bg-white z-10 flex flex-col items-center justify-center text-center p-10 hidden opacity-0 transition-opacity duration-500 rounded-r-3xl">
+                    <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mb-6">
+                        <i data-lucide="check-circle" class="w-10 h-10 text-green-500"></i>
+                    </div>
+                    <h3 class="text-3xl font-serif font-bold text-forest mb-4">Tack för ditt meddelande!</h3>
+                    <p class="text-lg text-gray-600 mb-8">Vi har tagit emot din förfrågan och kommer att kontakta dig så snart som möjligt.</p>
+                    <button onclick="resetForm()" class="px-8 py-3 bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold rounded-full transition-colors">
+                        Skicka ett till meddelande
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 pt-16 pb-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-slate-500 text-sm">&copy; <script>document.write(new Date().getFullYear())</script> Vasstaksgruppen AB.</p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        // Form Validation & Submission Handling
+        const form = document.getElementById('contact-form');
+        const successState = document.getElementById('success-state');
+        const submitBtn = document.getElementById('submit-btn');
+
+        function showError(inputId, errorId) {
+            document.getElementById(inputId).classList.add('border-red-500', 'focus:border-red-500', 'focus:ring-red-500/20', 'bg-red-50');
+            document.getElementById(errorId).classList.remove('hidden');
+        }
+
+        function clearError(inputId, errorId) {
+            document.getElementById(inputId).classList.remove('border-red-500', 'focus:border-red-500', 'focus:ring-red-500/20', 'bg-red-50');
+            document.getElementById(errorId).classList.add('hidden');
+        }
+
+        function isValidEmail(email) {
+            return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+        }
+
+        // Live validation clearing
+        ['name', 'email', 'message'].forEach(id => {
+            document.getElementById(id).addEventListener('input', () => {
+                clearError(id, `${id}-error`);
+            });
+        });
+
+        form.addEventListener('submit', (e) => {
+            e.preventDefault(); // Prevent actual submission
+            
+            let isValid = true;
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const message = document.getElementById('message').value.trim();
+
+            if (!name) { showError('name', 'name-error'); isValid = false; }
+            
+            if (!email || !isValidEmail(email)) { 
+                showError('email', 'email-error'); 
+                isValid = false; 
+            }
+            
+            if (!message) { showError('message', 'message-error'); isValid = false; }
+
+            if (isValid) {
+                // Simulate loading/sending state
+                submitBtn.innerHTML = '<i data-lucide="loader" class="w-5 h-5 mr-2 animate-spin"></i> Skickar...';
+                submitBtn.disabled = true;
+                lucide.createIcons(); // refresh icons
+
+                // Simulate network request
+                setTimeout(() => {
+                    successState.classList.remove('hidden');
+                    setTimeout(() => { successState.classList.remove('opacity-0'); }, 50);
+                }, 1000);
+            }
+        });
+
+        function resetForm() {
+            form.reset();
+            submitBtn.innerHTML = '<i data-lucide="send" class="w-5 h-5 mr-2"></i> Skicka Förfrågan';
+            submitBtn.disabled = false;
+            lucide.createIcons();
+            
+            successState.classList.add('opacity-0');
+            setTimeout(() => { successState.classList.add('hidden'); }, 500);
+        }
+    </script>
+</body>
+</html>
